@@ -9,7 +9,7 @@ A Viscoelastic Two-Phase Solver employing the IsoAdvector Interface Reconstructi
 - [OpenFOAM v6](https://openfoam.org/download/source/ "OpenFOAM v6") sourced on the currently open shell
 
 ### Downloading
-- `git clone https://github.com/Leibniz-IWT/viscoInterFlow .git`
+- `git clone https://github.com/Leibniz-IWT/viscoInterFlow.git`
 
 or
 - Manually download and extract the release zip archive
