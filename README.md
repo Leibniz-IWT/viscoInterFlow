@@ -17,3 +17,6 @@ or
 ### Compilling
 1. `cd viscoInterFlow`
 2. `./Allwmake`
+
+## Usage Instructions
+### The viscoelasticProperties file
