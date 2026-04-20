@@ -1,0 +1,24 @@
+viscoInterFlow.C
+
+/* Custom Two Phase Mixture */
+incompressible/transportModel/transportModel.C
+incompressible/incompressibleTwoPhaseMixture/incompressibleTwoPhaseMixture.C
+
+/* Custom Immiscible Incompressible Two Phase Mixture */
+immiscibleIncompressibleTwoPhaseMixture/immiscibleIncompressibleTwoPhaseMixture.C
+
+/* IsoAdvector */
+isoAdvector/isoCutCell/isoCutCell.C
+isoAdvector/isoCutFace/isoCutFace.C
+isoAdvector/isoAdvection/isoAdvection.C
+
+/* Viscoelastic Models */
+viscoelastic/viscoelasticModel/viscoelasticModel.C
+viscoelastic/viscoelasticLaws/viscoelasticLaw/viscoelasticLaw.C
+viscoelastic/viscoelasticLaws/viscoelasticLaw/newViscoelasticLaw.C
+viscoelastic/viscoelasticLaws/Giesekus/Giesekus.C
+viscoelastic/viscoelasticLaws/Oldroyd-B/Oldroyd_B.C
+viscoelastic/viscoelasticLaws/multiMode/multiMode.C
+
+/* Executable Solver */
+EXE = $(FOAM_USER_APPBIN)/viscoInterFlow

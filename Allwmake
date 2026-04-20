@@ -1,0 +1,44 @@
+#!/bin/sh
+
+cd solvers
+
+mkdir immiscibleIncompressibleTwoPhaseMixture/lnInclude
+mkdir incompressible/lnInclude
+mkdir isoAdvector/lnInclude
+mkdir viscoelastic/lnInclude
+
+cd immiscibleIncompressibleTwoPhaseMixture/lnInclude
+ln -s ../immiscibleIncompressibleTwoPhaseMixture.C
+ln -s ../immiscibleIncompressibleTwoPhaseMixture.H
+
+cd ../../incompressible/lnInclude
+ln -s ../incompressibleTwoPhaseMixture/incompressibleTwoPhaseMixture.C
+ln -s ../incompressibleTwoPhaseMixture/incompressibleTwoPhaseMixture.H
+ln -s ../transportModel/transportModel.C
+ln -s ../transportModel/transportModel.H
+
+cd ../../isoAdvector/lnInclude
+ln -s ../isoAdvection/isoAdvectionTemplates.C
+ln -s ../isoAdvection/isoAdvection.C
+ln -s ../isoAdvection/isoAdvection.H
+ln -s ../isoCutCell/isoCutCell.C
+ln -s ../isoCutCell/isoCutCell.H
+ln -s ../isoCutFace/isoCutFace.C
+ln -s ../isoCutFace/isoCutFace.H
+
+cd ../../viscoelastic/lnInclude
+ln -s ../viscoelasticModel/viscoelasticModel.C
+ln -s ../viscoelasticModel/viscoelasticModel.H
+ln -s ../viscoelasticLaws/viscoelasticLaw/newViscoelasticLaw.C
+ln -s ../viscoelasticLaws/viscoelasticLaw/viscoelasticLaw.C
+ln -s ../viscoelasticLaws/viscoelasticLaw/viscoelasticLaw.H
+ln -s ../viscoelasticLaws/Giesekus/Giesekus.C
+ln -s ../viscoelasticLaws/Giesekus/Giesekus.H
+ln -s ../viscoelasticLaws/Oldroyd-B/Oldroyd_B.C
+ln -s ../viscoelasticLaws/Oldroyd-B/Oldroyd_B.H
+ln -s ../viscoelasticLaws/multiMode/multiMode.C
+ln -s ../viscoelasticLaws/multiMode/multiMode.H
+
+cd ../..
+
+wmake
